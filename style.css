@@ -1,0 +1,285 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7fb;
+  color: #222;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 70rem;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 2.5rem 0;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+}
+
+/* Header - Flexbox */
+.header {
+  background-color: #004aad;
+  color: white;
+  padding: 1rem 0;
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: opacity 0.3s;
+}
+
+.nav-links a:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
+/* Hero - Flexbox */
+.hero {
+  padding: 3.5rem 0;
+  min-height: 45vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-text h1 {
+  font-size: 3.5vw;
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.hero-text h2 {
+  font-size: 3.5vw;
+  font-weight: 800;
+  margin: 0.3rem 0 1rem;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.avatar {
+  width: 14rem;
+  height: 14rem;
+  background-color: #c7ddf5;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 6rem;
+  transition: transform 0.3s;
+}
+
+.avatar:hover {
+  transform: scale(1.05);
+}
+
+/* Simple Color-Changing Animation */
+@keyframes colorChange {
+  0% {
+    color: #ff6b4a;
+  }
+  50% {
+    color: #004aad;
+  }
+  100% {
+    color: #e63946;
+  }
+}
+
+.role-anim {
+  animation: colorChange 3s infinite alternate;
+}
+
+/* Skills - CSS Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.skill-card {
+  background-color: #004aad;
+  color: white;
+  padding: 1.3rem;
+  border-radius: 0.5rem;
+  text-align: center;
+  transition: transform 0.3s, background-color 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-0.3rem);
+  background-color: #003380;
+}
+
+.skill-card p {
+  font-size: 0.85rem;
+}
+
+/* Projects - CSS Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  max-width: 45rem;
+  margin: 0 auto;
+}
+
+.project-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.project-card {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 0.6rem;
+  padding: 2rem 1.5rem 6.5rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-0.3rem);
+  box-shadow: 0 0.5rem 1.2rem rgba(0, 0, 0, 0.1);
+}
+
+.project-card p {
+  color: #666;
+  margin-top: 0.3rem;
+}
+
+/* Contact Form */
+.contact-form {
+  background-color: white;
+  max-width: 24rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border-radius: 0.7rem;
+  box-shadow: 0 0.25rem 0.8rem rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.contact-form label {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #004aad;
+  border-radius: 0.3rem;
+  font-family: inherit;
+}
+
+.contact-form button {
+  margin-top: 0.5rem;
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 0.7rem;
+  border-radius: 0.3rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #003380;
+}
+
+/* Footer & Back to Top */
+.footer {
+  background-color: #004aad;
+  color: white;
+  padding: 1.2rem 0;
+  margin-top: 2rem;
+  font-size: 0.85rem;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.top-btn {
+  position: fixed;
+  bottom: 1.2rem;
+  right: 1.2rem;
+  background-color: #004aad;
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 0.3rem;
+  font-size: 0.85rem;
+}
+
+/* Responsive Media Query */
+@media (max-width: 48rem) {
+  .hero-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1,
+  .hero-text h2 {
+    font-size: 2.2rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
